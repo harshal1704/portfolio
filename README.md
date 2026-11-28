@@ -1,56 +1,108 @@
-# Harshal Meshram — Developer Portfolio
+# Personal Developer Portfolio
 
-A responsive, single-page developer portfolio built with pure **HTML5**, **CSS3**, and **Vanilla JavaScript**—featuring a dark futuristic obsidian-and-purple aesthetic, sticky frosted-glass navigation, full-screen sections, and smooth scroll animations.
+A responsive personal portfolio website showcasing my technical skills, projects, educational background, and software development journey. Built with a separate frontend and serverless backend architecture.
 
----
+## Live Website
 
-## ✨ Features
+🌐 [Visit Portfolio](https://harshal1704.github.io/portfolio/)
 
-- **Single-Page Full-Viewport Layout:** Dedicated `100vh` sections for **Home**, **About**, **Skills**, **Projects**, and **Contact** with smooth anchor scrolling.
-- **Sticky Glassmorphism Navbar:** Top navigation bar with active scroll-spy tracking, gradient CTA button, and a collapsible mobile menu.
-- **Editorial Two-Column About Section:** Pairs a bold uppercase headline with a multi-paragraph story highlighting software engineering and Industrial IoT work.
-- **4 Core Skill Pillars & 6 Featured Projects:** Showcases Full-Stack Web, Android & Java, IoT & Computer Vision, and Unity Game Development alongside 6 hands-on projects (**Finny**, **AerialEYE**, **3D Endless Runner**, **Jarvis Assistant**, **Smart Home Monitoring System**, and **Line Following Robot**).
-- **Scroll-Reveal Animations:** Powered by the browser's native `IntersectionObserver` API for lightweight, GPU-friendly card transitions.
-- **Direct Email Contact Form:** Pre-fills and opens the visitor's default email client using `mailto:` encoding.
-- **Fully Responsive:** Adapts seamlessly across desktop, tablet (`960px`), and mobile (`560px`) viewports.
+## Features
 
----
+- Responsive design for desktop, tablet, and mobile.
+- Interactive navigation and scroll animations.
+- Personal introduction and technical skills showcase.
+- Project showcase.
+- Functional contact form with direct email delivery.
+- Cloudflare Turnstile CAPTCHA integration.
+- Server-side input validation and secure API key management.
+- Automated deployment using GitHub Actions.
 
-## 📁 Folder Structure
+## Technology Stack
 
-```text
-harshal-portfolio/
-├── index.html       # Semantic page structure and sections
-├── style.css        # Custom properties, CSS Grid layouts, and responsive breakpoints
-├── script.js        # Mobile menu toggle, scroll-spy, IntersectionObserver, and mailto handler
-├── Me.png           # Hero portrait cutout image
-└── README.md        # Project documentation
+| Technology | Purpose |
+|---|---|
+| HTML5 | Website structure |
+| CSS3 | Styling and responsive design |
+| JavaScript | Interactivity and API integration |
+| Node.js | Backend runtime |
+| Resend API | Email delivery |
+| Cloudflare Turnstile | Bot and spam protection |
+| Vercel | Serverless backend hosting |
+| GitHub Pages | Frontend hosting |
+| GitHub Actions | Automated deployment |
+| Git & GitHub | Version control |
+
+## System Architecture
+
+Website Visitor → Frontend → Cloudflare Turnstile → Vercel Contact API → Resend API → Email Inbox
+
+## Project Structure
+
+```
+ChosenOne/
+├── .github/
+│   └── workflows/
+│       └── deploy.yml
+├── frontend/
+│   ├── index.html
+│   ├── style.css
+│   ├── script.js
+│   └── Images and assets
+├── portfolio-backend/
+│   ├── api/
+│   │   └── contact.js
+│   ├── package.json
+│   ├── package-lock.json
+│   └── .env
+├── .gitignore
+└── README.md
 ```
 
+The backend directory is maintained separately from the public frontend repository.
+
+## Security
+
+- API keys stored securely using Vercel environment variables.
+- Server-side CAPTCHA token verification.
+- Email and form input validation.
+- CORS configuration.
+- Restricted request methods.
+- Sensitive files excluded from version control.
+
+## Run Locally
+
+Clone the frontend repository:
+
+```bash
+git clone https://github.com/harshal1704/portfolio.git
+cd portfolio
+```
+
+Open `frontend/index.html` using VS Code Live Server.
+
+The contact form communicates with the separately hosted Vercel backend.
+
+## Deployment
+
+The frontend is deployed through GitHub Pages using GitHub Actions. The backend is hosted independently on Vercel as a serverless API.
+
+## Future Improvements
+
+- API rate limiting.
+- Dark and light theme switching.
+- Improved accessibility.
+- Performance optimization.
+- Additional project showcases.
+
+## Author
+
+**Harshal Meshram**
+
+Aspiring Software Developer | Industrial IoT Engineering Student
+
+- GitHub: [harshal1704](https://github.com/harshal1704)
+- Email: harshalm612@gmail.com
+
 ---
 
-## 🚀 Getting Started
-
-No build tools, package managers, or dependencies are required.
-
-1. Download or clone this repository into a folder.
-2. Ensure `index.html`, `style.css`, `script.js`, and your portrait image (`Me.png`) are in the same directory.
-3. Open `index.html` directly in any modern web browser (Chrome, Edge, Firefox, Safari) or run it with the **Live Server** extension in VS Code.
-
----
-
-## 🛠️ Customization Guide
-
-- **Portrait Image:** Replace `Me.png` with your own transparent-background PNG cutout and update the `src` attribute inside `.hero-right` in `index.html`.
-- **Project Links:** Update the `href="https://github.com/"` links on each project card in `index.html` with your live repository or demo URLs.
-- **Social Links:** Update the GitHub, LinkedIn, and Instagram URLs in the `<footer>` section of `index.html`.
-- **Theme Colors:** Edit the CSS variables inside `:root` at the top of `style.css` (`--bg`, `--surface`, `--purple-bright`, `--pink`, `--coral`) to customize the color palette.
-
----
-
-## 👨‍💻 Author
-
-**Harshal Meshram**  
-B.E. in Industrial IoT Engineering — Priyadarshini College of Engineering, Nagpur  
-- **Email:** harshalm612@gmail.com  
-- **Instagram:** [@harshal.meshram.01](https://www.instagram.com/harshal.meshram.01)
+Built with curiosity, creativity, and a passion for software development.

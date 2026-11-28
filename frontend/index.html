@@ -15,7 +15,10 @@
         href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700;800&display=swap"
         rel="stylesheet" />
     <link rel="stylesheet" href="style.css" />
-    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">
+
+    <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer>
+    </script>
 </head>
 
 <body>
@@ -83,14 +86,14 @@
         </div>
 
         <div class="hero-right">
-            <img src="Me.png" alt="Harshal Meshram" />
+            <img src="images/Me.png" alt="Harshal Meshram" />
         </div>
     </section>
 
     <!-- 2. ABOUT -->
     <section class="about container" id="about">
         <div class="about-grid">
-            
+
             <div class="about-left-title">
                 <h2>
                     TURNING IDEAS INTO CODE
@@ -98,7 +101,7 @@
                 </h2>
             </div>
 
-            
+
             <div class="about-text">
                 <p class="about-lead">
                     I'm <strong>Harshal Meshram</strong>, an aspiring Software Developer
@@ -286,6 +289,10 @@
                         required></textarea>
                 </label>
 
+                <div class="cf-turnstile" data-sitekey="0x4AAAAAAGXarOAnmnFyR1QB" data-theme="dark">
+                </div>
+                <!-- <div class="cf-turnstile" data-sitekey="1x00000000000000000000AA" data-theme="dark">
+                </div> -->
                 <button type="submit" class="btn-submit">SEND MESSAGE ✈</button>
                 <p class="form-status" id="formStatus"></p>
 
